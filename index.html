@@ -76,4 +76,5 @@ $('dutyCsv').onclick=()=>{const now=Date.now();const lines=[['Dienstnummer','IC-
 setInterval(updateTimers,1000);
 let savedPage=0;window.addEventListener('beforeprint',()=>{savedPage=page;printing=true;page=0;render()});window.addEventListener('afterprint',()=>{printing=false;page=savedPage;render()});$('print').onclick=()=>window.print();render();
 </script>
+<script type="module" src="firebase-sync.js"></script>
 </body></html>
