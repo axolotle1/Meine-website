@@ -45,7 +45,7 @@ header{background:linear-gradient(100deg,#080d12,#14202c 65%,#0a1119);border-bot
 <script>
 'use strict';
 const ranges=[
-[1,1,'Chief of Police','Command Staff'],[2,2,'Assistant Chief','Command Staff'],[3,5,'Deputy Chief','Command Staff'],[6,10,'Commander','Command Staff'],[11,20,'Captain','Management'],[21,30,'Lieutenant','Management'],[31,50,'Sergeant','Supervisors'],[51,70,'Senior Officer','Patrol Division'],[71,100,'Officer III','Patrol Division'],[101,130,'Officer II','Patrol Division'],[131,170,'Officer','Patrol Division'],[171,200,'Rekrut','Academy'],[201,201,'Auszubildender','Academy']];
+[1,1,'Chief of Police','Command Staff'],[2,2,'Assistant Chief','Command Staff'],[3,5,'Deputy Chief','Command Staff'],[6,10,'Commander','Command Staff'],[11,20,'Captain','Management'],[21,30,'Lieutenant','Management'],[31,50,'Sergeant','Supervisors'],[51,70,'Senior Officer','Patrol Division'],[71,100,'Officer III','Patrol Division'],[101,130,'Officer II','Patrol Division'],[131,170,'Officer','Patrol Division'],[171,200,'Rekrut','Academy'],[201,201,'Praktikant','Academy']];
 const rankGroups=new Map(ranges.map(r=>[r[2],r[3]]));
 const oldRankMap={'Sergeant I':'Sergeant','Sergeant II':'Sergeant','Police Officer III':'Officer III','Police Officer II':'Officer II','Police Officer I':'Officer','Cadet':'Rekrut'};
 const $=id=>document.getElementById(id);const fmt=n=>String(n);const defaults=ranges.flatMap(([a,b,rank,group])=>Array.from({length:b-a+1},(_,i)=>({id:a+i,rank,group,name:'',memo:'',status:'Frei'})));const key='lspd_dienstnummern_v2';let records=defaults.map(r=>({...r}));let page=0,editId=null,printing=false;
